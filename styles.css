@@ -131,10 +131,12 @@ a:focus-visible {
 }
 
 .brand-logo {
-  width: 2.75rem;
-  height: 3.375rem;
-  border-radius: 3px;
-  object-fit: cover;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 0;
+  object-fit: contain;
+  filter: invert(1) grayscale(1);
+  mix-blend-mode: screen;
 }
 
 .brand-copy {
@@ -1479,7 +1481,7 @@ a:focus-visible {
   }
 
   .brand-logo {
-    width: 2.25rem;
+    width: 2.75rem;
     height: 2.75rem;
   }
 
