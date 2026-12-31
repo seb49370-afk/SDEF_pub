@@ -170,36 +170,42 @@ h2 em,
 }
 
 .brand {
+  position: relative;
   display: inline-flex;
   flex-shrink: 0;
   align-items: center;
-  gap: 12px;
   color: var(--ink);
 }
 
-.brand-mark {
-  width: 52px;
-  height: 52px;
+.brand-logo-wrap {
+  position: relative;
+  display: block;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
 }
 
-.brand-copy {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.1;
+.brand-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
 }
 
-.brand-copy strong {
-  font-size: 1.35rem;
+.brand-year {
+  position: absolute;
+  right: -8px;
+  bottom: 2px;
+  display: grid;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--paper);
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--white);
+  font-size: 0.62rem;
   font-weight: 800;
-  letter-spacing: 0.08em;
-}
-
-.brand-copy > span {
-  margin-top: 4px;
-  font-size: 0.72rem;
-  font-weight: 650;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  place-items: center;
 }
 
 .site-nav {
@@ -476,9 +482,41 @@ h2 em,
   pointer-events: none;
 }
 
-.hero-image-wrap img {
+.hero-image-wrap > img {
   width: 100%;
   height: auto;
+}
+
+.hero-screen-logo {
+  position: absolute;
+  z-index: 2;
+  top: 57.2%;
+  left: 50%;
+  display: flex;
+  width: 51.1%;
+  height: 22.4%;
+  padding: 8px 14px;
+  transform: translate(-50%, -50%);
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.hero-screen-logo img {
+  width: auto;
+  max-width: 58%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hero-screen-logo span {
+  padding-left: 12px;
+  border-left: 1px solid var(--line);
+  font-family: var(--font-serif);
+  font-size: clamp(1.8rem, 4vw, 3.6rem);
+  line-height: 1;
 }
 
 .hero-card {
@@ -540,8 +578,8 @@ h2 em,
   top: 2px;
   right: -22px;
   display: flex;
-  width: 88px;
-  height: 88px;
+  width: 64px;
+  height: 64px;
   border: 1px solid rgba(215, 183, 122, 0.5);
   border-radius: 50%;
   align-items: center;
@@ -556,8 +594,8 @@ h2 em,
 }
 
 .hero-stamp strong {
-  color: var(--coral);
-  font-size: 1.25rem;
+  color: var(--gold);
+  font-size: 1.35rem;
 }
 
 .hero-bottom {
@@ -1132,27 +1170,28 @@ h2 em,
 
 .contact-signature {
   display: flex;
-  margin-top: 54px;
+  width: max-content;
+  margin-top: 40px;
+  padding: 10px 16px;
+  border-radius: 14px;
   align-items: center;
   gap: 14px;
-  color: rgba(255, 255, 255, 0.3);
+  background: var(--paper);
+  color: var(--ink);
 }
 
-.contact-signature > span {
-  font-size: 3rem;
-  font-weight: 800;
-  letter-spacing: -0.08em;
-  line-height: 1;
+.contact-signature img {
+  width: 82px;
+  height: 82px;
+  object-fit: contain;
 }
 
-.contact-signature small {
+.contact-signature span {
   padding-left: 14px;
-  border-left: 1px solid rgba(255, 255, 255, 0.18);
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  line-height: 1.5;
-  text-transform: uppercase;
+  border-left: 1px solid var(--line);
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  line-height: 1;
 }
 
 .contact-form {
@@ -1265,38 +1304,14 @@ h2 em,
   gap: 40px;
 }
 
-.footer-monogram {
-  position: relative;
-  display: grid;
-  width: 64px;
-  height: 64px;
-  border-radius: 18px;
-  background: var(--ink);
-  color: var(--white);
-  font-size: 1.25rem;
-  font-weight: 800;
-  letter-spacing: -0.04em;
-  place-items: center;
+.footer-brand .brand-logo-wrap {
+  width: 96px;
+  height: 96px;
 }
 
-.footer-monogram i {
-  position: absolute;
-  top: -6px;
-  right: -8px;
-  display: grid;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--coral);
-  color: var(--ink);
-  font-size: 0.58rem;
-  font-style: normal;
-  letter-spacing: 0;
-  place-items: center;
-}
-
-.footer-brand .brand-copy {
-  display: none;
+.footer-brand .brand-year {
+  right: -2px;
+  bottom: 6px;
 }
 
 .footer-main > p {
@@ -1597,17 +1612,16 @@ h2 em,
     min-height: 76px;
   }
 
-  .brand-mark {
-    width: 44px;
-    height: 44px;
+  .brand-logo-wrap {
+    width: 56px;
+    height: 56px;
   }
 
-  .brand-copy strong {
-    font-size: 1.15rem;
-  }
-
-  .brand-copy > span {
-    font-size: 0.62rem;
+  .brand-year {
+    right: -6px;
+    width: 24px;
+    height: 24px;
+    font-size: 0.55rem;
   }
 
   .js .site-nav {
@@ -1677,11 +1691,21 @@ h2 em,
     height: 38px;
   }
 
+  .hero-screen-logo {
+    padding: 4px 8px;
+    gap: 6px;
+  }
+
+  .hero-screen-logo span {
+    padding-left: 6px;
+    font-size: 1.8rem;
+  }
+
   .hero-stamp {
     top: -12px;
     right: -6px;
-    width: 70px;
-    height: 70px;
+    width: 56px;
+    height: 56px;
   }
 
   .hero-bottom {
@@ -1832,8 +1856,9 @@ h2 em,
     display: none;
   }
 
-  .footer-brand .brand-copy {
-    display: flex;
+  .footer-brand .brand-logo-wrap {
+    width: 72px;
+    height: 72px;
   }
 
   .footer-nav {

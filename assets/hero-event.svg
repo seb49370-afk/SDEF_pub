@@ -60,12 +60,7 @@
   <ellipse cx="450" cy="610" rx="330" ry="70" fill="#070d19" opacity=".55" filter="url(#blur)"/>
   <path d="M170 330q0-26 26-26h508q26 0 26 26v250H170Z" fill="url(#stage)" stroke="#6f7890" stroke-opacity=".45"/>
   <path d="M194 330q0-2 2-2h508q2 0 2 2v218H194Z" fill="#111b30" stroke="#d7b77a" stroke-opacity=".22"/>
-  <path d="M220 350h460v170H220Z" fill="#1d2943" stroke="#fff" stroke-opacity=".08"/>
-  <path d="M220 350 450 520M680 350 450 520M220 520l230-170M680 520 450 350" stroke="#fff" stroke-opacity=".035"/>
-  <circle cx="450" cy="408" r="96" fill="none" stroke="#d7b77a" stroke-opacity=".16"/>
-  <circle cx="450" cy="408" r="76" fill="none" stroke="#d7b77a" stroke-opacity=".1"/>
-  <text x="450" y="420" text-anchor="middle" fill="#f6f3ed" font-family="Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-5">SB</text>
-  <text x="450" y="458" text-anchor="middle" fill="#d7b77a" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="6">ÉVÉNEMENTIEL 29</text>
+  <path d="M220 350h460v170H220Z" fill="#f6f3ed" stroke="#d7b77a" stroke-opacity=".35"/>
   <path d="M140 580h620l54 70H86Z" fill="#2b3852"/>
   <path d="M140 580h620l18 23H122Z" fill="#d7b77a" opacity=".5"/>
   <path d="M86 650h728v26H86Z" fill="#111a2d"/>

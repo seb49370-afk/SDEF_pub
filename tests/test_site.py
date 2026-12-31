@@ -82,6 +82,13 @@ class SiteTests(unittest.TestCase):
         form = next(form for form in self.parser.forms if form.get("id") == "contact-form")
         self.assertIn("data-email", form)
 
+    def test_supplied_logo_is_used(self):
+        logo = "assets/logo-sb-evenementiel.jpg"
+        logo_images = [image for image in self.parser.images if image.get("src") == logo]
+        self.assertGreaterEqual(len(logo_images), 4)
+        self.assertIn(f'href="{logo}"', self.html)
+        self.assertTrue((ROOT / logo).read_bytes().startswith(b"\xff\xd8"))
+
     def test_responsive_breakpoints_are_present(self):
         self.assertIn("@media (max-width: 900px)", self.css)
         self.assertIn("@media (max-width: 640px)", self.css)

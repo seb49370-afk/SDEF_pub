@@ -29,7 +29,7 @@ Tant que cette adresse est vide, le formulaire affiche un message explicite et n
 - `index.html` : contenu et structure sémantique de la page.
 - `styles.css` : mise en page responsive, styles et animations.
 - `script.js` : menu mobile, apparitions au défilement et préparation du message de contact.
-- `assets/` : identité visuelle et illustration locale au format SVG.
+- `assets/` : logo SB Événementiel fourni, favicon et illustration locale de la scène.
 - `tests/test_site.py` : contrôles statiques sans dépendance externe.
 
 ## Vérifications
