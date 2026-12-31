@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" role="img" aria-labelledby="title description">
+  <title id="title">Scène de réception SB Événementiel 29</title>
+  <desc id="description">Une scène contemporaine éclairée par des faisceaux dorés et corail, face à une salle silencieuse.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#25314e"/>
+      <stop offset="0.52" stop-color="#17213a"/>
+      <stop offset="1" stop-color="#0e1629"/>
+    </linearGradient>
+    <linearGradient id="beamGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5d99c" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#d7b77a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamCoral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3a48d" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#e87b5d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#34425f"/>
+      <stop offset="1" stop-color="#1d2943"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#d7b77a" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#d7b77a" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="900" height="760" fill="url(#background)"/>
+  <circle cx="450" cy="300" r="330" fill="url(#halo)"/>
+  <g opacity=".16" stroke="#fff" stroke-width="1">
+    <path d="M90 0v760M810 0v760M0 140h900M0 620h900"/>
+    <path d="M0 0l900 760M900 0 0 760" opacity=".25"/>
+  </g>
+  <g>
+    <path d="M180 0h54L520 590H280Z" fill="url(#beamGold)"/>
+    <path d="M666 0h54L620 590H380Z" fill="url(#beamCoral)"/>
+    <path d="M390 0h42L560 560H340Z" fill="url(#beamGold)" opacity=".65"/>
+    <path d="M510 0h42L560 560H340Z" fill="url(#beamCoral)" opacity=".55"/>
+  </g>
+  <g fill="#f7dfb0" filter="url(#softGlow)">
+    <circle cx="207" cy="34" r="7"/>
+    <circle cx="693" cy="34" r="7"/>
+    <circle cx="411" cy="26" r="6"/>
+    <circle cx="531" cy="26" r="6"/>
+  </g>
+  <g opacity=".55" fill="#d7b77a">
+    <circle cx="120" cy="180" r="2"/>
+    <circle cx="770" cy="240" r="2"/>
+    <circle cx="150" cy="350" r="1.5"/>
+    <circle cx="735" cy="410" r="1.5"/>
+    <circle cx="300" cy="150" r="1.5"/>
+    <circle cx="610" cy="170" r="1.5"/>
+  </g>
+  <ellipse cx="450" cy="610" rx="330" ry="70" fill="#070d19" opacity=".55" filter="url(#blur)"/>
+  <path d="M170 330q0-26 26-26h508q26 0 26 26v250H170Z" fill="url(#stage)" stroke="#6f7890" stroke-opacity=".45"/>
+  <path d="M194 330q0-2 2-2h508q2 0 2 2v218H194Z" fill="#111b30" stroke="#d7b77a" stroke-opacity=".22"/>
+  <path d="M220 350h460v170H220Z" fill="#1d2943" stroke="#fff" stroke-opacity=".08"/>
+  <path d="M220 350 450 520M680 350 450 520M220 520l230-170M680 520 450 350" stroke="#fff" stroke-opacity=".035"/>
+  <circle cx="450" cy="408" r="96" fill="none" stroke="#d7b77a" stroke-opacity=".16"/>
+  <circle cx="450" cy="408" r="76" fill="none" stroke="#d7b77a" stroke-opacity=".1"/>
+  <text x="450" y="420" text-anchor="middle" fill="#f6f3ed" font-family="Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-5">SB</text>
+  <text x="450" y="458" text-anchor="middle" fill="#d7b77a" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="6">ÉVÉNEMENTIEL 29</text>
+  <path d="M140 580h620l54 70H86Z" fill="#2b3852"/>
+  <path d="M140 580h620l18 23H122Z" fill="#d7b77a" opacity=".5"/>
+  <path d="M86 650h728v26H86Z" fill="#111a2d"/>
+  <g fill="#0a1120">
+    <circle cx="130" cy="670" r="34"/>
+    <path d="M62 760v-38q0-52 68-52t68 52v38Z"/>
+    <circle cx="260" cy="690" r="30"/>
+    <path d="M200 760v-28q0-42 60-42t60 42v28Z"/>
+    <circle cx="390" cy="670" r="35"/>
+    <path d="M318 760v-40q0-50 72-50t72 50v40Z"/>
+    <circle cx="530" cy="688" r="31"/>
+    <path d="M468 760v-30q0-42 62-42t62 42v30Z"/>
+    <circle cx="665" cy="666" r="35"/>
+    <path d="M593 760v-42q0-52 72-52t72 52v42Z"/>
+    <circle cx="790" cy="694" r="29"/>
+    <path d="M734 760v-26q0-40 56-40t56 40v26Z"/>
+  </g>
+  <g fill="#d7b77a" opacity=".5">
+    <circle cx="130" cy="660" r="3"/>
+    <circle cx="390" cy="660" r="3"/>
+    <circle cx="665" cy="656" r="3"/>
+  </g>
+  <path d="M0 738q225-30 450 0t450 0v22H0Z" fill="#0a1120"/>
+</svg>
