@@ -25,7 +25,7 @@ if (navigationToggle && navigation) {
   });
 
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 800) setMenuState(false);
+    if (window.innerWidth > 1000) setMenuState(false);
   });
 }
 
