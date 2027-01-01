@@ -1065,6 +1065,106 @@ a:focus-visible {
   line-height: 1.5;
 }
 
+.legal-section {
+  background: var(--paper);
+}
+
+.legal-container {
+  width: min(1050px, calc(100% - 4rem));
+}
+
+.legal-section .section-heading {
+  max-width: 700px;
+  margin-bottom: 3rem;
+}
+
+.legal-intro {
+  max-width: 620px;
+  margin: 1.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.legal-grid,
+.legal-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.legal-details {
+  margin-top: 1.25rem;
+}
+
+.legal-card,
+.legal-detail {
+  padding: 2rem;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.legal-detail {
+  border-top: 2px solid #d9c8f4;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.legal-card h3,
+.legal-detail h3 {
+  margin: 0 0 1.25rem;
+  font-family: var(--display);
+  font-size: 1.45rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.legal-card > p,
+.legal-detail p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.85;
+}
+
+.legal-card > p {
+  margin-bottom: 1.25rem;
+}
+
+.legal-list {
+  margin: 0;
+}
+
+.legal-list > div {
+  display: grid;
+  grid-template-columns: minmax(7rem, 0.35fr) minmax(0, 1fr);
+  gap: 1rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.legal-list > div:last-child {
+  border-bottom: 0;
+}
+
+.legal-list dt {
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 650;
+}
+
+.legal-list dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.85rem;
+}
+
+.legal-card a,
+.legal-detail a {
+  color: var(--violet);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .site-footer {
   padding: 3.5rem 0 1.5rem;
   background: var(--night-deep);
@@ -1666,6 +1766,25 @@ a:focus-visible {
   .lightbox-footer p {
     max-width: 65%;
     font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .legal-grid,
+  .legal-details {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .legal-card,
+  .legal-detail {
+    padding: 1.5rem;
+  }
+
+  .legal-list > div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
   }
 }
 
